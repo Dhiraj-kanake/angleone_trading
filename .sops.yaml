@@ -1,0 +1,4 @@
+# .sops.yaml
+creation_rules:
+  - path_regex: .*.yml$
+    pgp: "F31F378C2454F73F2C86C7695514DCC0A6505A0C"
